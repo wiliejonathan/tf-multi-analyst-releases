@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-30T11:29:54.158150+00:00",
+  "updatedAt": "2026-12-01T19:09:36.887064+00:00",
   "source": "Dukascopy daily BID candles",
   "sourceUrl": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "method": {
@@ -560,12 +560,12 @@
         "provisional": false
       },
       "2026-11": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 0.588195,
-        "dailyBars": 20,
+        "status": "Semi-Trend",
+        "efficiencyRatio": 0.52229,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "CHFJPY": {
@@ -843,11 +843,11 @@
       },
       "2026-11": {
         "status": "Ranging",
-        "efficiencyRatio": 0.030212,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.03987,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "CADJPY": {
@@ -1125,11 +1125,11 @@
       },
       "2026-11": {
         "status": "Ranging",
-        "efficiencyRatio": 0.197997,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.164953,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "GBPJPY": {
@@ -1407,11 +1407,11 @@
       },
       "2026-11": {
         "status": "Ranging",
-        "efficiencyRatio": 0.17717,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.159528,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "EURJPY": {
@@ -1689,11 +1689,11 @@
       },
       "2026-11": {
         "status": "Ranging",
-        "efficiencyRatio": 0.119019,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.142275,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "NZDJPY": {
@@ -1971,11 +1971,11 @@
       },
       "2026-11": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.253687,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.250613,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "USDJPY": {
@@ -2535,11 +2535,11 @@
       },
       "2026-11": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.332193,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.340745,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "EURUSD": {
@@ -2817,11 +2817,11 @@
       },
       "2026-11": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.296533,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.337846,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "USDCHF": {
@@ -3099,11 +3099,11 @@
       },
       "2026-11": {
         "status": "Ranging",
-        "efficiencyRatio": 0.169838,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.198788,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "USDCAD": {
@@ -3381,11 +3381,11 @@
       },
       "2026-11": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.423207,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.429528,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "AUDUSD": {
@@ -3663,11 +3663,11 @@
       },
       "2026-11": {
         "status": "Trending/Rally",
-        "efficiencyRatio": 0.655473,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.623682,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "NZDUSD": {
@@ -3945,11 +3945,11 @@
       },
       "2026-11": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.350219,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.362593,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "EURGBP": {
@@ -4227,11 +4227,11 @@
       },
       "2026-11": {
         "status": "Ranging",
-        "efficiencyRatio": 0.192784,
-        "dailyBars": 20,
+        "efficiencyRatio": 0.066532,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     },
     "EURNZD": {
@@ -4508,12 +4508,12 @@
         "provisional": false
       },
       "2026-11": {
-        "status": "Semi-Trend",
-        "efficiencyRatio": 0.288574,
-        "dailyBars": 20,
+        "status": "Ranging",
+        "efficiencyRatio": 0.229156,
+        "dailyBars": 21,
         "start": "2026-11-02",
-        "end": "2026-11-27",
-        "provisional": true
+        "end": "2026-11-30",
+        "provisional": false
       }
     }
   },
@@ -4525,7 +4525,7 @@
     {
       "pair": "XAUUSD",
       "year": 2026,
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     }
   ],
   "sources": {
