@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-04T03:06:16.659803+00:00",
+  "updatedAt": "2026-12-07T11:28:29.219967+00:00",
   "source": "Dukascopy daily BID candles",
   "sourceUrl": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "method": {
@@ -577,10 +577,10 @@
       },
       "2026-12": {
         "status": "Trending/Rally",
-        "efficiencyRatio": 1.0,
-        "dailyBars": 3,
+        "efficiencyRatio": 0.922629,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -867,10 +867,10 @@
       },
       "2026-12": {
         "status": "Trending/Rally",
-        "efficiencyRatio": 0.748279,
-        "dailyBars": 3,
+        "efficiencyRatio": 0.882275,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -1157,10 +1157,10 @@
       },
       "2026-12": {
         "status": "Trending/Rally",
-        "efficiencyRatio": 1.0,
-        "dailyBars": 3,
+        "efficiencyRatio": 0.856277,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -1446,11 +1446,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 0.765226,
-        "dailyBars": 3,
+        "status": "Semi-Trend",
+        "efficiencyRatio": 0.32334,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -1736,11 +1736,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Semi-Trend",
-        "efficiencyRatio": 0.390784,
-        "dailyBars": 3,
+        "status": "Ranging",
+        "efficiencyRatio": 0.247466,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -2026,11 +2026,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 1.0,
-        "dailyBars": 3,
+        "status": "Ranging",
+        "efficiencyRatio": 0.085491,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -2317,10 +2317,10 @@
       },
       "2026-12": {
         "status": "Trending/Rally",
-        "efficiencyRatio": 1.0,
-        "dailyBars": 2,
+        "efficiencyRatio": 0.83375,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-02",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -2607,10 +2607,10 @@
       },
       "2026-12": {
         "status": "Trending/Rally",
-        "efficiencyRatio": 0.854826,
-        "dailyBars": 3,
+        "efficiencyRatio": 0.948854,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -2898,9 +2898,9 @@
       "2026-12": {
         "status": "Trending/Rally",
         "efficiencyRatio": 1.0,
-        "dailyBars": 3,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -3188,9 +3188,9 @@
       "2026-12": {
         "status": "Trending/Rally",
         "efficiencyRatio": 1.0,
-        "dailyBars": 2,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-02",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -3476,11 +3476,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 1.0,
-        "dailyBars": 3,
+        "status": "Ranging",
+        "efficiencyRatio": 0.090505,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -3766,11 +3766,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 1.0,
-        "dailyBars": 3,
+        "status": "Ranging",
+        "efficiencyRatio": 0.178328,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -4056,11 +4056,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Ranging",
-        "efficiencyRatio": 0.085308,
-        "dailyBars": 3,
+        "status": "Trending/Rally",
+        "efficiencyRatio": 0.550958,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -4346,11 +4346,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 1.0,
-        "dailyBars": 3,
+        "status": "Ranging",
+        "efficiencyRatio": 0.241374,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     },
@@ -4636,28 +4636,20 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 0.917474,
-        "dailyBars": 3,
+        "status": "Ranging",
+        "efficiencyRatio": 0.078832,
+        "dailyBars": 4,
         "start": "2026-12-01",
-        "end": "2026-12-03",
+        "end": "2026-12-04",
         "provisional": true
       }
     }
   },
   "errors": [
     {
-      "pair": "USDJPY",
-      "error": "Unexpected symbol"
-    },
-    {
-      "pair": "USDCHF",
-      "error": "Unexpected symbol"
-    },
-    {
       "pair": "XAUUSD",
       "year": 2026,
-      "error": "HTTP Error 503: Service Unavailable"
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     }
   ],
   "sources": {
