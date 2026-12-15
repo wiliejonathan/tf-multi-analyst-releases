@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-14T17:18:08.159337+00:00",
+  "updatedAt": "2026-12-15T21:35:00.964698+00:00",
   "source": "Dukascopy daily BID candles",
   "sourceUrl": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "method": {
@@ -577,10 +577,10 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.151308,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.057471,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -866,11 +866,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 0.590694,
-        "dailyBars": 9,
+        "status": "Semi-Trend",
+        "efficiencyRatio": 0.491568,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -1157,10 +1157,10 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.13581,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.167068,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -1447,10 +1447,10 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.071338,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.061409,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -1737,10 +1737,10 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.036973,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.079067,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -2027,10 +2027,10 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.05988,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.075718,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -2607,10 +2607,10 @@
       },
       "2026-12": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.435153,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.392029,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -2897,10 +2897,10 @@
       },
       "2026-12": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.417666,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.313459,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -3187,10 +3187,10 @@
       },
       "2026-12": {
         "status": "Trending/Rally",
-        "efficiencyRatio": 0.763906,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.635381,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -3477,10 +3477,10 @@
       },
       "2026-12": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.397155,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.286961,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -3766,11 +3766,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Trending/Rally",
-        "efficiencyRatio": 0.568695,
-        "dailyBars": 9,
+        "status": "Semi-Trend",
+        "efficiencyRatio": 0.371324,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -4056,11 +4056,11 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Semi-Trend",
-        "efficiencyRatio": 0.342978,
-        "dailyBars": 9,
+        "status": "Ranging",
+        "efficiencyRatio": 0.15009,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -4347,10 +4347,10 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.088752,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.044658,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     },
@@ -4637,15 +4637,19 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.13346,
-        "dailyBars": 9,
+        "efficiencyRatio": 0.056361,
+        "dailyBars": 10,
         "start": "2026-12-01",
-        "end": "2026-12-11",
+        "end": "2026-12-14",
         "provisional": true
       }
     }
   },
   "errors": [
+    {
+      "pair": "USDJPY",
+      "error": "Unexpected symbol"
+    },
     {
       "pair": "XAUUSD",
       "year": 2026,
