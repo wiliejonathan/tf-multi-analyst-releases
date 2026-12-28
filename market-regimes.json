@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T08:56:47.049651+00:00",
+  "updatedAt": "2026-12-28T09:43:24.410526+00:00",
   "source": "Dukascopy daily BID candles",
   "sourceUrl": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "method": {
@@ -4653,7 +4653,7 @@
     {
       "pair": "XAUUSD",
       "year": 2026,
-      "error": "The read operation timed out"
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "sources": {
