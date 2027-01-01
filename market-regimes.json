@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T09:19:49.191669+00:00",
+  "updatedAt": "2027-01-01T09:41:14.736075+00:00",
   "source": "Dukascopy daily BID candles",
   "sourceUrl": "https://www.dukascopy.com/swiss/english/marketwatch/historical/",
   "method": {
@@ -577,11 +577,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.014812,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.047097,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "CHFJPY": {
@@ -866,12 +866,12 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Ranging",
-        "efficiencyRatio": 0.222413,
-        "dailyBars": 21,
+        "status": "Semi-Trend",
+        "efficiencyRatio": 0.267758,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "CADJPY": {
@@ -1157,11 +1157,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.219985,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.143256,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "GBPJPY": {
@@ -1447,11 +1447,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.093673,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.165313,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "EURJPY": {
@@ -1737,11 +1737,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.080714,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.15411,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "NZDJPY": {
@@ -2027,11 +2027,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.083357,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.02664,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "USDJPY": {
@@ -2607,11 +2607,11 @@
       },
       "2026-12": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.45727,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.48148,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "EURUSD": {
@@ -2897,11 +2897,11 @@
       },
       "2026-12": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.352943,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.380607,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "USDCHF": {
@@ -3187,11 +3187,11 @@
       },
       "2026-12": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.4196,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.428749,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "USDCAD": {
@@ -3477,11 +3477,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.186494,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.20141,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "AUDUSD": {
@@ -3766,12 +3766,12 @@
         "provisional": false
       },
       "2026-12": {
-        "status": "Ranging",
-        "efficiencyRatio": 0.227292,
-        "dailyBars": 21,
+        "status": "Semi-Trend",
+        "efficiencyRatio": 0.26118,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "NZDUSD": {
@@ -4057,11 +4057,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.133678,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.159762,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "EURGBP": {
@@ -4347,11 +4347,11 @@
       },
       "2026-12": {
         "status": "Ranging",
-        "efficiencyRatio": 0.00856,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.004408,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     },
     "EURNZD": {
@@ -4637,11 +4637,11 @@
       },
       "2026-12": {
         "status": "Semi-Trend",
-        "efficiencyRatio": 0.255971,
-        "dailyBars": 21,
+        "efficiencyRatio": 0.256469,
+        "dailyBars": 22,
         "start": "2026-12-01",
-        "end": "2026-12-30",
-        "provisional": true
+        "end": "2026-12-31",
+        "provisional": false
       }
     }
   },
@@ -4653,7 +4653,12 @@
     {
       "pair": "XAUUSD",
       "year": 2026,
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "pair": "XAUUSD",
+      "year": 2027,
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "sources": {
